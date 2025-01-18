@@ -1,0 +1,123 @@
+:root {
+  --bg: #070d17;
+  --panel: #111c30;
+  --line: #314971;
+  --text: #edf3ff;
+  --accent: #72f6d2;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 22% 22%, #21406c 0%, transparent 38%),
+    radial-gradient(circle at 80% 80%, #4a1c3a 0%, transparent 41%),
+    var(--bg);
+}
+
+.shell {
+  width: min(1140px, 98vw);
+  background: color-mix(in srgb, var(--panel) 94%, black);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 14px 44px rgba(0, 0, 0, 0.46);
+}
+
+header h1 { margin: 0; }
+header p { margin-top: 0.35rem; opacity: 0.86; }
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0.85rem 0;
+}
+
+button,
+label,
+input[type="file"] {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #12233f;
+  color: var(--text);
+  padding: 0.42rem 0.66rem;
+}
+
+button { cursor: pointer; }
+button:hover { background: #1d3560; }
+
+label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+}
+
+#status {
+  margin-left: auto;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.canvas-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+article {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #0f1a2e;
+  padding: 0.5rem;
+}
+
+article h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  border: 1px solid #2d4369;
+  border-radius: 10px;
+  background: #050d19;
+}
+
+.palette {
+  margin-top: 0.75rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.45rem;
+}
+
+.swatch {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #101f37;
+  overflow: hidden;
+}
+
+.swatch-color {
+  height: 46px;
+}
+
+.swatch-meta {
+  padding: 0.3rem 0.5rem;
+  font-size: 0.82rem;
+}
+
+@media (max-width: 780px) {
+  .canvas-grid {
+    grid-template-columns: 1fr;
+  }
+}
