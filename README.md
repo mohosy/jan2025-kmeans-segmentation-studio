@@ -10,3 +10,5 @@ A browser-based computer vision mini-lab for image color quantization and palett
 
 ## Run
 Open `index.html` in a modern browser.
+
+Review burst seed PR (2026-02-27).
